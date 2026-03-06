@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Kevin Kalassa | Advanced Dental Care in Kinshasa</title>
+  <meta
+    name="description"
+    content="A redesigned multi-page dental website for Dr. Kevin Kalassa with immersive Three.js visuals, premium service pages, and a modern appointment funnel."
+  >
+  <link rel="stylesheet" href="styles/styles.css">
+  <script type="module" src="js/script.js"></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-shell" aria-label="Primary">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">DK</span>
+          <span class="brand-text">
+            <strong>Dr. Kevin Kalassa</strong>
+            <span>Advanced Dental Studio</span>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="nav-toggle-line"></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact" class="nav-cta">Book Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <p class="hero-kicker">Kinshasa • restorative, cosmetic, surgical dentistry</p>
+          <h1 class="section-title">Dental care engineered like a luxury clinical experience.</h1>
+          <p class="hero-text">
+            Dr. Kevin Kalassa combines precision diagnostics, aesthetic judgment, and calm chairside care to build
+            treatment plans that feel both sophisticated and trustworthy.
+          </p>
+          <div class="cta-row">
+            <a class="btn" href="#contact">Schedule a consultation</a>
+            <a class="btn secondary" href="#services">Explore the six specialties</a>
+          </div>
+          <div class="metric-grid">
+            <article class="metric-card">
+              <strong>15+</strong>
+              <span>years delivering advanced dental care with a patient-first workflow</span>
+            </article>
+            <article class="metric-card">
+              <strong>6</strong>
+              <span>dedicated service pathways with their own treatment pages</span>
+            </article>
+            <article class="metric-card">
+              <strong>1:1</strong>
+              <span>consultation style focused on clarity, comfort, and long-term outcomes</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="scene-shell" data-scene="landing"></div>
+          <div class="floating-note">
+            <span class="note-label">Precision Stack</span>
+            <p>Digital planning, minimally invasive treatment logic, and premium finishing standards.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-band section">
+      <div class="container band-grid">
+        <article class="band-card reveal">
+          <strong>Clinical calm</strong>
+          <p>Every touchpoint is shaped to reduce friction, explain decisions, and keep the environment composed.</p>
+        </article>
+        <article class="band-card reveal">
+          <strong>Aesthetic intelligence</strong>
+          <p>Functional treatment is paired with proportional smile design so results look intentional, not generic.</p>
+        </article>
+        <article class="band-card reveal">
+          <strong>Long-horizon care</strong>
+          <p>Maintenance, prevention, and aftercare are built into the system instead of treated as afterthoughts.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container split-layout split-highlight">
+        <div class="profile-frame reveal">
+          <img src="images/profile.png" alt="Portrait of Dr. Kevin Kalassa">
+        </div>
+
+        <div class="stack reveal">
+          <p class="eyebrow">About the practice</p>
+          <h2 class="section-title align-left">A high-trust clinic language with global treatment standards.</h2>
+          <p>
+            Dr. Kevin Kalassa is positioned as a premium dental surgeon serving Kinshasa with a balanced mix of
+            preventive, restorative, cosmetic, orthodontic, implant, and periodontal care.
+          </p>
+          <p>
+            The redesign shifts the brand from a conventional brochure site to a sharper clinical identity: editorial
+            typography, immersive motion, and a deliberate page flow that frames treatment like a measured design
+            process.
+          </p>
+          <div class="detail-grid">
+            <article class="detail-card">
+              <span class="detail-label">Training</span>
+              <strong>Advanced restorative and cosmetic case planning</strong>
+              <p>Structured consultation, diagnosis, and treatment sequencing.</p>
+            </article>
+            <article class="detail-card">
+              <span class="detail-label">Approach</span>
+              <strong>Clarity before intervention</strong>
+              <p>Patients are guided through the why, the timing, and the expected outcome.</p>
+            </article>
+            <article class="detail-card">
+              <span class="detail-label">Positioning</span>
+              <strong>Premium but accessible</strong>
+              <p>The experience feels elevated without losing credibility or warmth.</p>
+            </article>
+            <article class="detail-card">
+              <span class="detail-label">Focus</span>
+              <strong>Durable oral health</strong>
+              <p>Every treatment path aims to improve both immediate confidence and long-term stability.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="scene-panel reveal">
+          <div class="scene-shell" data-scene="profile"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section-contrast">
+      <div class="container">
+        <div class="center-copy reveal">
+          <p class="eyebrow">Six core specialties</p>
+          <h2 class="section-title">Every service now has its own destination page.</h2>
+          <p class="section-intro">
+            The homepage introduces the treatment ecosystem, while each specialty page carries a focused narrative,
+            dedicated metrics, and its own Three.js scene language.
+          </p>
+        </div>
+
+        <div class="service-grid">
+          <a class="service-card reveal" href="services/general-dentistry.html">
+            <span class="card-index">01 • Core Care</span>
+            <h3>General Dentistry</h3>
+            <p>Comprehensive exams, hygiene planning, fillings, and preventive care that keep issues small and manageable.</p>
+            <span class="text-link">Open service page</span>
+          </a>
+
+          <a class="service-card reveal" href="services/cosmetic-dentistry.html">
+            <span class="card-index">02 • Smile Design</span>
+            <h3>Cosmetic Dentistry</h3>
+            <p>Whitening, bonding, veneers, and aesthetic refinements designed around proportion and confidence.</p>
+            <span class="text-link">Open service page</span>
+          </a>
+
+          <a class="service-card reveal" href="services/orthodontics.html">
+            <span class="card-index">03 • Alignment</span>
+            <h3>Orthodontics</h3>
+            <p>Braces and aligner pathways that correct positioning, bite efficiency, and smile balance.</p>
+            <span class="text-link">Open service page</span>
+          </a>
+
+          <a class="service-card reveal" href="services/dental-implants.html">
+            <span class="card-index">04 • Restoration</span>
+            <h3>Dental Implants</h3>
+            <p>Fixed tooth replacement solutions planned for stability, natural function, and lifelike aesthetics.</p>
+            <span class="text-link">Open service page</span>
+          </a>
+
+          <a class="service-card reveal" href="services/rootcanal.html">
+            <span class="card-index">05 • Endodontics</span>
+            <h3>Root Canal Therapy</h3>
+            <p>Tooth-saving intervention for infected nerves, designed to relieve pain and preserve structure.</p>
+            <span class="text-link">Open service page</span>
+          </a>
+
+          <a class="service-card reveal" href="services/periodontal.html">
+            <span class="card-index">06 • Gum Health</span>
+            <h3>Periodontal Care</h3>
+            <p>Assessment and treatment for gum inflammation, recession, and the long-term support around teeth.</p>
+            <span class="text-link">Open service page</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container split-layout">
+        <div class="stack reveal">
+          <p class="eyebrow">Clinical framework</p>
+          <h2 class="section-title align-left">A treatment sequence designed to feel structured from the first visit.</h2>
+          <p>
+            Instead of presenting dentistry as isolated procedures, the new experience explains how a case moves:
+            assessment, digital diagnosis, treatment execution, and follow-through.
+          </p>
+          <div class="process-grid">
+            <article class="process-card">
+              <span class="step-index">Step 01</span>
+              <h3>Consultation</h3>
+              <p>Review goals, symptoms, and history to define the problem correctly before proposing solutions.</p>
+            </article>
+            <article class="process-card">
+              <span class="step-index">Step 02</span>
+              <h3>Diagnostics</h3>
+              <p>Use examination findings and imaging to reduce guesswork and build an accurate treatment route.</p>
+            </article>
+            <article class="process-card">
+              <span class="step-index">Step 03</span>
+              <h3>Precision Care</h3>
+              <p>Deliver the intervention with attention to comfort, clean execution, and predictable outcomes.</p>
+            </article>
+            <article class="process-card">
+              <span class="step-index">Step 04</span>
+              <h3>Review</h3>
+              <p>Monitor healing, function, and maintenance needs so results stay stable over time.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="scene-panel reveal">
+          <div class="scene-shell" data-scene="general"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="center-copy reveal">
+          <p class="eyebrow">Patient trust</p>
+          <h2 class="section-title">The visual redesign still supports the same message: confidence and care.</h2>
+          <p class="section-intro">
+            Testimonials are positioned as social proof for the clinical narrative rather than filler content.
+          </p>
+        </div>
+
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal">
+            <span class="quote-mark">“</span>
+            <p>The site now feels like the level of care you expect before you even book. Clean, calm, and premium.</p>
+            <strong>Marie L.</strong>
+          </article>
+          <article class="testimonial-card reveal">
+            <span class="quote-mark">“</span>
+            <p>It clearly explains treatment options instead of overwhelming patients with generic dental marketing.</p>
+            <strong>Jean-Paul K.</strong>
+          </article>
+          <article class="testimonial-card reveal">
+            <span class="quote-mark">“</span>
+            <p>The dedicated implant and cosmetic pages make it easier to understand what each service actually covers.</p>
+            <strong>Sophie M.</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-contrast">
+      <div class="container contact-layout">
+        <div class="stack reveal">
+          <p class="eyebrow">Contact and booking</p>
+          <h2 class="section-title align-left">A cleaner appointment funnel with stronger service context.</h2>
+          <p class="section-intro">
+            The contact block now supports discovery and conversion together: address, hours, treatment interest, and a
+            compact consultation form.
+          </p>
+          <div class="contact-list">
+            <article class="contact-card">
+              <span>Location</span>
+              <h3>Gombe, Kinshasa</h3>
+              <p>123 Avenue de la Dentisterie, positioned as a premium private clinic environment.</p>
+            </article>
+            <article class="contact-card">
+              <span>Contact</span>
+              <h3><a href="tel:+243815900622">+243 815 900 622</a></h3>
+              <p><a href="mailto:info@drkalassa.cd">info@drkalassa.cd</a></p>
+            </article>
+            <article class="contact-card">
+              <span>Hours</span>
+              <h3>Monday to Saturday</h3>
+              <p>Weekdays: 8:00 AM - 6:00 PM. Saturday: 9:00 AM - 2:00 PM.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="panel reveal">
+          <p class="eyebrow">Consultation form</p>
+          <h2 class="section-title align-left">Request a visit</h2>
+          <form class="form-grid" data-appointment-form>
+            <div class="field">
+              <label for="home-name">Full name</label>
+              <input id="home-name" name="name" type="text" placeholder="Your full name" required>
+            </div>
+            <div class="field">
+              <label for="home-phone">Phone number</label>
+              <input id="home-phone" name="phone" type="tel" placeholder="+243..." required>
+            </div>
+            <div class="field">
+              <label for="home-email">Email address</label>
+              <input id="home-email" name="email" type="email" placeholder="you@example.com" required>
+            </div>
+            <div class="field">
+              <label for="home-service">Service of interest</label>
+              <select id="home-service" name="service">
+                <option value="">Select a service</option>
+                <option>General Dentistry</option>
+                <option>Cosmetic Dentistry</option>
+                <option>Orthodontics</option>
+                <option>Dental Implants</option>
+                <option>Root Canal Therapy</option>
+                <option>Periodontal Care</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="home-message">Treatment notes</label>
+              <textarea id="home-message" name="message" placeholder="Tell us what you want help with."></textarea>
+            </div>
+            <button class="btn" type="submit">Request appointment</button>
+            <p class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-panel">
+        <div class="footer-grid">
+          <div>
+            <h3>Dr. Kevin Kalassa</h3>
+            <p>
+              A premium multi-page dental presence built around clarity, motion, and a stronger treatment-first brand.
+            </p>
+          </div>
+          <div>
+            <strong>Navigation</strong>
+            <ul class="footer-links">
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#experience">Experience</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <strong>Service Pages</strong>
+            <ul class="footer-links">
+              <li><a href="services/general-dentistry.html">General Dentistry</a></li>
+              <li><a href="services/cosmetic-dentistry.html">Cosmetic Dentistry</a></li>
+              <li><a href="services/orthodontics.html">Orthodontics</a></li>
+              <li><a href="services/dental-implants.html">Dental Implants</a></li>
+              <li><a href="services/rootcanal.html">Root Canal Therapy</a></li>
+              <li><a href="services/periodontal.html">Periodontal Care</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>Designed as a modern static experience with shared styles, shared scripts, and page-specific 3D scenes.</span>
+          <span>Kinshasa, Democratic Republic of the Congo</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

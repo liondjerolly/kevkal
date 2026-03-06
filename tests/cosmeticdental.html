@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Kevin Kalassa - Dentiste à Kinshasa</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Add this to your existing CSS */
+        .language-selector {
+            display: flex;
+            gap: 5px;
+            margin-left: 30px;
+        }
+        
+        .lang-btn {
+            padding: 8px 12px;
+            background: var(--gray);
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 600;
+        }
+        
+        .lang-btn.active {
+            background: var(--primary);
+            color: var(--light);
+            border-color: var(--primary);
+        }
+        
+        .lang-btn:hover {
+            background: var(--secondary);
+            color: var(--light);
+        }
+        
+        /* Hide all language content by default */
+        [data-lang] {
+            display: none;
+        }
+        
+        [data-lang].active {
+            display: block;
+        }
+        
+        /* Mobile responsive */
+        @media (max-width: 768px) {
+            .language-selector {
+                margin-left: 15px;
+            }
+            
+            .lang-btn {
+                padding: 6px 10px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="../index.html">
+                        <i class="fas fa-tooth"></i>
+                        <h1>Dr. Kevin Kalassa</h1>
+                    </a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="../index.html" data-lang="en">Home</a></li>
+                    <li><a href="../index.html" data-lang="fr">Accueil</a></li>
+                    <li><a href="../index.html" data-lang="pt">Início</a></li>
+                    
+                    <li><a href="../index.html#about" data-lang="en">About</a></li>
+                    <li><a href="../index.html#about" data-lang="fr">À Propos</a></li>
+                    <li><a href="../index.html#about" data-lang="pt">Sobre</a></li>
+                    
+                    <li><a href="../index.html#services" data-lang="en">Services</a></li>
+                    <li><a href="../index.html#services" data-lang="fr">Services</a></li>
+                    <li><a href="../index.html#services" data-lang="pt">Serviços</a></li>
+                    
+                    <li><a href="../index.html#testimonials" data-lang="en">Testimonials</a></li>
+                    <li><a href="../index.html#testimonials" data-lang="fr">Témoignages</a></li>
+                    <li><a href="../index.html#testimonials" data-lang="pt">Depoimentos</a></li>
+                    
+                    <li><a href="../index.html#contact" data-lang="en">Contact</a></li>
+                    <li><a href="../index.html#contact" data-lang="fr">Contact</a></li>
+                    <li><a href="../index.html#contact" data-lang="pt">Contato</a></li>
+                </ul>
+                
+                <div class="language-selector">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="fr">FR</button>
+                    <button class="lang-btn" data-lang="pt">PT</button>
+                </div>
+                
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Service Hero Section - Multiple Languages -->
+    <section class="service-hero">
+        <div class="container">
+            <div class="service-hero-content">
+                <!-- English -->
+                <div data-lang="en" class="active">
+                    <h1>Root Canal Therapy</h1>
+                    <p>Pain-free treatment to save your natural teeth and relieve discomfort</p>
+                    <a href="../index.html#contact" class="btn">Schedule Emergency Visit</a>
+                </div>
+                
+                <!-- French -->
+                <div data-lang="fr">
+                    <h1>Traitement de Canal</h1>
+                    <p>Traitement sans douleur pour sauver vos dents naturelles et soulager l'inconfort</p>
+                    <a href="../index.html#contact" class="btn">Programmer une Visite d'Urgence</a>
+                </div>
+                
+                <!-- Portuguese -->
+                <div data-lang="pt">
+                    <h1>Tratamento de Canal</h1>
+                    <p>Tratamento indolor para salvar seus dentes naturais e aliviar o desconforto</p>
+                    <a href="../index.html#contact" class="btn">Agendar Visita de Emergência</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Details - Multiple Languages -->
+    <section class="service-details">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Root Canal Therapy">
+                </div>
+                <div class="service-text">
+                    <!-- English -->
+                    <div data-lang="en" class="active">
+                        <h2>Save Your Tooth, Save Your Smile</h2>
+                        <p>Modern root canal therapy is a comfortable, effective procedure designed to save teeth that would otherwise need extraction. Dr. Kalassa uses advanced techniques and anesthesia to ensure your treatment is virtually pain-free.</p>
+                        
+                        <div class="service-features">
+                            <h3>Advanced Root Canal Treatment</h3>
+                            <div class="features-grid">
+                                <div class="feature-item">
+                                    <i class="fas fa-microscope"></i>
+                                    <h4>Digital Diagnosis</h4>
+                                    <p>Precise digital imaging for accurate treatment planning</p>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-syringe"></i>
+                                    <h4>Pain Management</h4>
+                                    <p>Advanced local anesthesia for complete comfort</p>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-ruler-combined"></i>
+                                    <h4>Precision Cleaning</h4>
+                                    <p>Thorough removal of infected pulp tissue</p>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-fill"></i>
+                                    <h4>Sealing & Protection</h4>
+                                    <p>Complete sealing and crown placement for long-term protection</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="myth-vs-fact">
+                            <h3>Root Canal Myths vs. Facts</h3>
+                            <div class="myth-fact-grid">
+                                <div class="myth">
+                                    <h4>Myth: Root canals are painful</h4>
+                                    <p><strong>Fact:</strong> Modern techniques make root canals no more uncomfortable than getting a filling</p>
+                                </div>
+                                <div class="myth">
+                                    <h4>Myth: Extraction is better</h4>
+                                    <p><strong>Fact:</strong> Saving your natural tooth is always the best option for oral health</p>
+                                </div>
+                                <div class="myth">
+                                    <h4>Myth: Root canals cause illness</h4>
+                                    <p><strong>Fact:</strong> This is a long-debunked myth; root canals are safe and effective</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="symptoms-treatment">
+                            <div class="symptoms">
+                                <h3>Signs You May Need Root Canal Therapy</h3>
+                                <ul>
+                                    <li>Severe toothache when chewing or applying pressure</li>
+                                    <li>Prolonged sensitivity to hot or cold temperatures</li>
+                                    <li>Darkening or discoloration of the tooth</li>
+                                    <li>Swollen and tender gums near the affected tooth</li>
+                                    <li>Persistent or recurring pimple on the gums</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="emergency-info">
+                                <h3>Emergency Root Canal Care</h3>
+                                <p>If you're experiencing severe dental pain, we offer emergency appointments to provide immediate relief. Don't wait - contact us immediately for urgent dental care.</p>
+                                <div class="emergency-contact">
+                                    <i class="fas fa-phone-alt"></i>
+                                    <span>Emergency Line: +243 81 234 5678</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- French -->
+                    <div data-lang="fr">
+                        <h2>Sauvez Votre Dent, Sauvez Votre Sourire</h2>
+                        <p>Le traitement moderne de canal est une procédure confortable et efficace conçue pour sauver les dents qui devraient autrement être extraites. Dr. Kalassa utilise des techniques avancées et une anesthésie pour garantir que votre traitement est pratiquement indolore.</p>
+                        
+                        <div class="service-features">
+                            <h3>Traitement de Canal Avancé</h3>
+                            <div class="features-grid">
+                                <div class="feature-item">
+                                    <i class="fas fa-microscope"></i>
+                                    <h4>Diagnostic Numérique</h4>
+                                    <p>Imagerie numérique précise pour une planification de traitement exacte</p>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-syringe"></i>
+                                    <h4>Gestion de la Douleur</h4>
+                                    <p>Anesthésie locale avancée pour un confort complet</p>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-ruler-combined"></i>
+                                    <h4>Nettoyage de Précision</h4>
+                                    <p>Élimination complète du tissu pulpaire infecté</p>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-fill"></i>
+                                    <h4>Scellement & Protection</h4>
+                                    <p>Scellement complet et pose de couronne pour une protection à long terme</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="myth-vs-fact">
+                            <h3>Mythes vs Faits sur le Traitement de Canal</h3>
+                            <div class="myth-fact-grid">
+                                <div class="myth">
+                                    <h4>Mythe: Les traitements de canal sont douloureux</h4>
+                                    <p><strong>Fait:</strong> Les techniques modernes rendent les traitements de canal pas plus inconfortables qu'une obturation</p>
+                                </div>
+                                <div class="myth">
+                                    <h4>Mythe: L'extraction est meilleure</h4>
+                                    <p><strong>Fait:</strong> Sauver votre dent naturelle est toujours la meilleure option pour la santé buccale</p>
+                                </div>
+                                <div class="myth">
+                                    <h4>Mythe: Les traitements de canal causent des maladies</h4>
+                                    <p><strong>Fait:</strong> C'est un mythe depuis longtemps démystifié; les traitements de canal sont sûrs et efficaces</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="symptoms-treatment">
+                            <div class="symptoms">
+                                <h3>Signes que Vous Pourriez Avoir Besoin d'un Traitement de Canal</h3>
+                                <ul>
+                                    <li>Mal de dent sévère en mâchant ou en appliquant une pression</li>
+                                    <li>Sensibilité prolongée au chaud ou au froid</li>
+                                    <li>Assombrissement ou décoloration de la dent</li>
+                                    <li>Gencives enflées et sensibles près de la dent affectée</li>
+                                    <li>Bouton persistant ou récurrent sur les gencives</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="emergency-info">
+                                <h3>Soins d'Urgence pour Traitement de Canal</h3>
+                                <p>Si vous ressentez une douleur dentaire sévère, nous proposons des rendez-vous d'urgence pour un soulagement immédiat. N'attendez pas - contactez-nous immédiatement pour des soins dentaires urgents.</p>
+                                <div class="emergency-contact">
+                                    <i class="fas fa-phone-alt"></i>
+                                    <span>Ligne d'Urgence: +243 81 234 5678</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Portuguese -->
+                    <div data-lang="pt">
+                        <h2>Salve Seu Dente, Salve Seu Sorriso</h2>
+                        <p>O tratamento de canal moderno é um procedimento confortável e eficaz projetado para salvar dentes que, de outra forma, precisariam ser extraídos. Dr. Kalassa usa técnicas avançadas e anestesia para garantir que seu tratamento seja virtualmente indolor.</p>
+                        
+                        <div class="service-features">
+                            <h3>Tratamento de Canal Avançado</h3>
+                            <div class="features-grid">
+                                <div class="feature-item">
+                                    <i class="fas fa-microscope"></i>
+                                    <h4>Diagnóstico Digital</h4>
+                                    <p>Imagens digitais precisas para planejamento de tratamento preciso</p>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-syringe"></i>
+                                    <h4>Gestão da Dor</h4>
+                                    <p>Anestesia local avançada para conforto completo</p>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-ruler-combined"></i>
+                                    <h4>Limpeza de Precisão</h4>
+                                    <p>Remoção completa do tecido pulpar infectado</p>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-fill"></i>
+                                    <h4>Vedação & Proteção</h4>
+                                    <p>Vedação completa e colocação de coroa para proteção de longo prazo</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="myth-vs-fact">
+                            <h3>Mitos vs Fatos sobre Tratamento de Canal</h3>
+                            <div class="myth-fact-grid">
+                                <div class="myth">
+                                    <h4>Mito: Tratamentos de canal são dolorosos</h4>
+                                    <p><strong>Fato:</strong> Técnicas modernas tornam os tratamentos de canal não mais desconfortáveis do que uma obturação</p>
+                                </div>
+                                <div class="myth">
+                                    <h4>Mito: Extração é melhor</h4>
+                                    <p><strong>Fato:</strong> Salvar seu dente natural é sempre a melhor opção para a saúde bucal</p>
+                                </div>
+                                <div class="myth">
+                                    <h4>Mito: Tratamentos de canal causam doenças</h4>
+                                    <p><strong>Fato:</strong> Este é um mito há muito desbancado; tratamentos de canal são seguros e eficazes</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="symptoms-treatment">
+                            <div class="symptoms">
+                                <h3>Sinais de que Você Pode Precisar de Tratamento de Canal</h3>
+                                <ul>
+                                    <li>Dor de dente severa ao mastigar ou aplicar pressão</li>
+                                    <li>Sensibilidade prolongada a temperaturas quentes ou frias</li>
+                                    <li>Escurecimento ou descoloração do dente</li>
+                                    <li>Gengivas inchadas e sensíveis perto do dente afetado</li>
+                                    <li>Espinha persistente ou recorrente nas gengivas</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="emergency-info">
+                                <h3>Cuidados de Emergência para Tratamento de Canal</h3>
+                                <p>Se você está sentindo dor dental severa, oferecemos consultas de emergência para alívio imediato. Não espere - entre em contato conosco imediatamente para cuidados dentários urgentes.</p>
+                                <div class="emergency-contact">
+                                    <i class="fas fa-phone-alt"></i>
+                                    <span>Linha de Emergência: +243 81 234 5678</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section - Multiple Languages -->
+    <section class="service-cta">
+        <div class="container">
+            <!-- English -->
+            <div data-lang="en" class="active">
+                <h2>Don't Live with Dental Pain</h2>
+                <p>If you're experiencing tooth pain, schedule an evaluation today. Early treatment can save your tooth.</p>
+                <a href="../index.html#contact" class="btn">Schedule Evaluation</a>
+            </div>
+            
+            <!-- French -->
+            <div data-lang="fr">
+                <h2>Ne Vivez Pas avec la Douleur Dentaire</h2>
+                <p>Si vous ressentez une douleur dentaire, programmez une évaluation aujourd'hui. Un traitement précoce peut sauver votre dent.</p>
+                <a href="../index.html#contact" class="btn">Programmer une Évaluation</a>
+            </div>
+            
+            <!-- Portuguese -->
+            <div data-lang="pt">
+                <h2>Não Viva com Dor Dental</h2>
+                <p>Se você está sentindo dor de dente, agende uma avaliação hoje. O tratamento precoce pode salvar seu dente.</p>
+                <a href="../index.html#contact" class="btn">Agendar Avaliação</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Multiple Languages -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Dr. Kevin Kalassa</h3>
+                    <!-- English -->
+                    <div data-lang="en" class="active">
+                        <p>Providing exceptional dental care with compassion and expertise to the Kinshasa community for over 15 years.</p>
+                    </div>
+                    <!-- French -->
+                    <div data-lang="fr">
+                        <p>Offrant des soins dentaires exceptionnels avec compassion et expertise à la communauté de Kinshasa depuis plus de 15 ans.</p>
+                    </div>
+                    <!-- Portuguese -->
+                    <div data-lang="pt">
+                        <p>Oferecendo cuidados dentários excepcionais com compaixão e expertise para a comunidade de Kinshasa há mais de 15 anos.</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3 data-lang="en" class="active">Quick Links</h3>
+                    <h3 data-lang="fr">Liens Rapides</h3>
+                    <h3 data-lang="pt">Links Rápidos</h3>
+                    <ul class="footer-links">
+                        <!-- Repeat for each language -->
+                        <li><a href="../index.html" data-lang="en">Home</a></li>
+                        <li><a href="../index.html" data-lang="fr">Accueil</a></li>
+                        <li><a href="../index.html" data-lang="pt">Início</a></li>
+                        
+                        <li><a href="../index.html#about" data-lang="en">About</a></li>
+                        <li><a href="../index.html#about" data-lang="fr">À Propos</a></li>
+                        <li><a href="../index.html#about" data-lang="pt">Sobre</a></li>
+                        
+                        <li><a href="../index.html#services" data-lang="en">Services</a></li>
+                        <li><a href="../index.html#services" data-lang="fr">Services</a></li>
+                        <li><a href="../index.html#services" data-lang="pt">Serviços</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 data-lang="en" class="active">Our Services</h3>
+                    <h3 data-lang="fr">Nos Services</h3>
+                    <h3 data-lang="pt">Nossos Serviços</h3>
+                    <ul class="footer-links">
+                        <li><a href="general-dentistry.html" data-lang="en">General Dentistry</a></li>
+                        <li><a href="general-dentistry.html" data-lang="fr">Dentisterie Générale</a></li>
+                        <li><a href="general-dentistry.html" data-lang="pt">Dentística Geral</a></li>
+                        
+                        <li><a href="cosmetic-dentistry.html" data-lang="en">Cosmetic Dentistry</a></li>
+                        <li><a href="cosmetic-dentistry.html" data-lang="fr">Dentisterie Esthétique</a></li>
+                        <li><a href="cosmetic-dentistry.html" data-lang="pt">Dentística Estética</a></li>
+                        
+                        <li><a href="orthodontics.html" data-lang="en">Orthodontics</a></li>
+                        <li><a href="orthodontics.html" data-lang="fr">Orthodontie</a></li>
+                        <li><a href="orthodontics.html" data-lang="pt">Ortodontia</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p data-lang="en" class="active">&copy; 2025 Dr. Kevin Kalassa Dental Practice. All rights reserved.</p>
+                <p data-lang="fr">&copy; 2025 Cabinet Dentaire Dr. Kevin Kalassa. Tous droits réservés.</p>
+                <p data-lang="pt">&copy; 2025 Consultório Dentário Dr. Kevin Kalassa. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Language Switching Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const langButtons = document.querySelectorAll('.lang-btn');
+            let currentLang = 'en';
+            
+            // Set initial language
+            setLanguage('en');
+            
+            langButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const lang = this.getAttribute('data-lang');
+                    setLanguage(lang);
+                });
+            });
+            
+            function setLanguage(lang) {
+                // Update buttons
+                langButtons.forEach(btn => {
+                    btn.classList.remove('active');
+                    if (btn.getAttribute('data-lang') === lang) {
+                        btn.classList.add('active');
+                    }
+                });
+                
+                // Show/hide content
+                document.querySelectorAll('[data-lang]').forEach(element => {
+                    element.classList.remove('active');
+                    if (element.getAttribute('data-lang') === lang) {
+                        element.classList.add('active');
+                    }
+                });
+                
+                currentLang = lang;
+                
+                // Update page title based on language
+                updatePageTitle(lang);
+            }
+            
+            function updatePageTitle(lang) {
+                const titles = {
+                    'en': 'Root Canal Therapy - Dr. Kevin Kalassa',
+                    'fr': 'Traitement de Canal - Dr. Kevin Kalassa',
+                    'pt': 'Tratamento de Canal - Dr. Kevin Kalassa'
+                };
+                document.title = titles[lang] || titles['en'];
+            }
+            
+            // Mobile menu functionality
+            document.querySelector('.mobile-menu').addEventListener('click', function() {
+                document.querySelector('.nav-links').classList.toggle('active');
+            });
+            
+            // Form submission
+            const form = document.getElementById('appointmentForm');
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const messages = {
+                        'en': 'Thank you for your appointment request! We will contact you shortly to confirm.',
+                        'fr': 'Merci pour votre demande de rendez-vous ! Nous vous contacterons sous peu pour confirmer.',
+                        'pt': 'Obrigado pelo seu pedido de consulta! Entraremos em contato em breve para confirmar.'
+                    };
+                    alert(messages[currentLang]);
+                    this.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>
